@@ -16,6 +16,8 @@ Saffron Trails is a perfume e-commerce frontend website designed with an elegant
 - Interactive frontend elements.
 
 ## Homepage Preview
+## Signup Page Preview
+![Signup Page](signup.png)
 
 ### Homepage – Screenshot 1
 ![Homepage Screenshot 1](home1.png)
@@ -26,9 +28,7 @@ Saffron Trails is a perfume e-commerce frontend website designed with an elegant
 ### Homepage – Screenshot 3
 ![Homepage Screenshot 3](home3.png)
 
-## Signup Page Preview
 
-![Signup Page](signup.png)
 
 ## Project Files
 - `homepage.html` – Main website homepage.
